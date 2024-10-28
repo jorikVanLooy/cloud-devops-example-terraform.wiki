@@ -1,0 +1,6 @@
+Welcome to the cloud-devops-example-terraform wiki!
+
+this wiki uses the (johnny decimal structure)[https://johnnydecimal.com/]
+
+10. how to
+20. architecture & decission making
