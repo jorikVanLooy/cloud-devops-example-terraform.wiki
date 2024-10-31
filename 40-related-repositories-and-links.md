@@ -10,6 +10,9 @@ AZURE_TENANT_ID
 AZURE_CLIENT_ID --> client id from the output of the terraform pipeline
 ```
 the environment names are dev, uat, prod.
+
+After the initial setup you've got to run the pipeline.
+To see the application you need to look at it via http. Https will break the application.
 ### 41.02 dotnet
 
 https://github.com/jorikVanLooy/dotnet-devops-example
@@ -22,3 +25,6 @@ AZURE_TENANT_ID
 AZURE_CLIENT_ID --> client id from the output of the terraform pipeline
 ```
 the environment names are dev, uat, prod.
+
+After the initial setup you've got to run the pipeline
+To see the application you need to look at it via http. Https will break the application.
