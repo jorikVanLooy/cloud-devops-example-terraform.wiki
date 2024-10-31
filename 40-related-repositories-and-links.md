@@ -1,4 +1,4 @@
-41.01 java-react
+### 41.01 java-react
 
 https://github.com/jorikVanLooy/cloud-devops
 
@@ -10,7 +10,7 @@ AZURE_TENANT_ID
 AZURE_CLIENT_ID --> client id from the output of the terraform pipeline
 ```
 the environment names are dev, uat, prod.
-41.02 dotnet
+### 41.02 dotnet
 
 https://github.com/jorikVanLooy/dotnet-devops-example
 
