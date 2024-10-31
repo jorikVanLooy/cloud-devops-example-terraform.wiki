@@ -7,3 +7,5 @@ this wiki uses the [johny decimal structure](https://johnnydecimal.com/).
 20 architecture & decission making
 
 30 devops related (pipelines & stuff)
+
+40 related repositories
